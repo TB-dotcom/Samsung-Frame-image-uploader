@@ -35,6 +35,10 @@ def main():
         tv.art().select_image(ZZ)
         logger.info("Image selected successfully.")
 
+        logger.info("Setting passe-partout to black...")
+        tv.art().change_matte(ZZ, 'shadowbox_black')
+        logger.info("Passe-partout changed successfully.")
+
     except Exception as e:
         logger.error(f"An error occurred: {e}")
         sys.exit(1)
