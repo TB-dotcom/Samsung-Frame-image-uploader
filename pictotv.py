@@ -39,6 +39,11 @@ def main():
         tv.art().change_matte(ZZ, 'shadowbox_black')
         logger.info("Passe-partout changed successfully.")
 
+        # Force TV to refresh the displayed artwork
+        logger.info("Refreshing artwork...")
+        tv.art().select_image(ZZ)
+        logger.info("Artwork refreshed successfully.")
+
     except Exception as e:
         logger.error(f"An error occurred: {e}")
         sys.exit(1)
